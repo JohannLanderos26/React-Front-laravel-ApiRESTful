@@ -36,3 +36,15 @@
     transform: rotate(360deg);
   }
 }
+
+.cliente-lista {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.cliente-item {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
